@@ -1,2 +1,3 @@
 # blender-python
-Notes on Blender Python dev. Work in progress.
+
+Notes on Blender Python development. Work in progress. [Wiki](https://github.com/mgiulio/blender-python/wiki).
